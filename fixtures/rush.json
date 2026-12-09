@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "capacity": [1, 2],
+  "cutoff": 24,
+  "vehicles": [
+    { "id": 10, "lane": 0, "at": 0, "service": 8, "priority": 0 },
+    { "id": 11, "lane": 0, "at": 1, "service": 7, "priority": 0 },
+    { "id": 20, "lane": 1, "at": 1, "service": 3, "priority": 0 },
+    { "id": 12, "lane": 0, "at": 2, "service": 2, "priority": 1 },
+    { "id": 21, "lane": 1, "at": 4, "service": 3, "priority": 1 }
+  ]
+}
